@@ -1,1 +1,1 @@
-Welcome to the pinned-down-server wiki!
+Welcome to the official Pinned Down server wiki!
